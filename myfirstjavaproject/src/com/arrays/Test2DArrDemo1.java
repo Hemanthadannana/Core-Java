@@ -36,6 +36,8 @@ public class Test2DArrDemo1 {
 		
 		
 		//for each loop 
+		
+		//in for each here 2d array converet to 1d array and then normal value
 		for (int[] a1 : arr) {
 			for (int a : a1) {
 				System.out.print(a + " ");
