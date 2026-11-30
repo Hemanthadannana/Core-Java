@@ -20,7 +20,7 @@ public class BubbleSort {
 		System.out.println(Arrays.toString(arr));
 
 		int temp = 0;
-		for (int i = 0; i < arr.length - 1; i++) { //3 rotations
+		for (int i = 0; i < arr.length - 1; i++) { //n-1 rotations
 			for (int j = 0; j < arr.length - 1 ; j++) { //after one rotation if u want to ignore sorted elemets put arr.lenght-1-i
 				if (arr[j] > arr[j + 1]) {
 					temp = arr[j];

@@ -1,7 +1,5 @@
 package com.arrays;
 
-import java.util.Arrays;
-
 //in 2 dimensinal array it have rows and columns
 //              0  1 2
 //matrix type 0|10,20,30
