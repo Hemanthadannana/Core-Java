@@ -30,12 +30,12 @@ public class StringFrequencyCount {
 			for (int j = 0; j < str.length(); j++) {
 
 				if (str.charAt(i) == str.charAt(j)) {
-//					count++;
+					count++;
 				}
 			}
 
-//			System.out.println(str.charAt(i) + " = " + count);
-			System.out.println(str.charAt(i));
+			System.out.println(str.charAt(i) + " = " + count);
+//			System.out.println(str.charAt(i));
 		}
 	}
 
