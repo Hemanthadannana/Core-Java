@@ -24,12 +24,14 @@ public class FIndFirstOccurence {
 					count++;
 				}
 			}
-			if (count == 1) {         // count>1: pedite first repeating character 
+			if (count == 1) { // count>1: pedite first repeating character
 				System.out.println(s.charAt(i));
 				break;
 			}
 
 		}
+		
+		sc.close();
 	}
 
 }
