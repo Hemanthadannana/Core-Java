@@ -19,6 +19,7 @@ public class TestListDemo1 {
 		l.add(50);
 
 		System.out.println(l);
+		System.out.println(l.contains(10));
 		
 		// If you want to iterate the elements then use Iterator
 		
