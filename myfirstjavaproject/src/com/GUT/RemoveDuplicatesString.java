@@ -31,6 +31,7 @@ public class RemoveDuplicatesString {
 			}
 			System.out.print(s.charAt(i) + "");
 		}
+		sc.close();
 	}
 
 }
