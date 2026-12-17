@@ -23,7 +23,7 @@ public class LargesrWord {
 		}
 
 		System.out.println(longest);
-
+		sc.close();
 	}
 
 }
