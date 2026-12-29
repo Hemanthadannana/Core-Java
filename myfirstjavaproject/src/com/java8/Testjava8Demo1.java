@@ -1,5 +1,8 @@
 package com.java8;
 
+// without lambda expressions
+
+
 interface In1{
 	void hello();
 }
